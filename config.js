@@ -2,16 +2,12 @@ window.SITE = {
   nome: "Sentinela Vans",
 
   whatsapp: {
-    // PENDENTE: só dígitos, com DDI e DDD, ex.: 5511999998888.
-    // Enquanto estiver vazio, o botão flutuante não aparece.
-    numero: "",
+    numero: "5531992070508", // só dígitos: 55 + DDD + número
     mensagem: "Olá! Tenho transporte escolar e quero conhecer o Sentinela Vans.",
   },
 
   contato: {
-    // PENDENTE: e-mail que recebe os pedidos do piloto.
-    // Enquanto estiver vazio, o formulário avisa que o envio ainda não está ativo.
-    email: "",
+    email: "willsabino@gmail.com", // recebe os pedidos do piloto (ativar o FormSubmit no 1º envio)
     // Opcional: chave do Web3Forms (https://web3forms.com). Se vazio, usa FormSubmit.
     web3formsChave: "",
     assunto: "Novo pedido de piloto pelo site Sentinela Vans",
